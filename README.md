@@ -23,6 +23,7 @@ In order to correctly import the project into the IDE it is firstly required to 
 		<dependency>catalogue-xml-to-xlsx</dependency>
 		<dependency>open-xml-reader</dependency>
 		<dependency>dcf-webservice-framework</dependency>
+		<dependency>dll_preloader</dependency>
 		<dependency>exceptions-manager</dependency>
 		<dependency>http-manager</dependency>
 		<dependency>http-manager-gui</dependency>
@@ -30,7 +31,7 @@ In order to correctly import the project into the IDE it is firstly required to 
 		<dependency>sql-script-executor</dependency>
 		<dependency>version-manager</dependency>
 		<dependency>window-size-save-restore</dependency>
-		<dependency>zip-manager</dependency>
+		<dependency>zip-manager</dependency>	
 	</dependencies>
 	
 Next, extract all the zip packages inside your workspace. At this stage you can simply open the IDE and import all projects available in the workspace.
