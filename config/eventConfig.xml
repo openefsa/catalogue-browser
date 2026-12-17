@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+	<entry key="event.enabled">true</entry>
+	<entry key="event.title">Service Interruption Notice</entry>
+	<entry key="event.message"><![CDATA[
+    Dear Network Members,<br><br>We would like to inform you that, as part of precautionary cybersecurity measures, the <b>EFSA Data Collection Framework (DCF)</b> will be temporarily unavailable from <b>24 December to 3 January (inclusive)</b>.<br><br>As a consequence, tools and services relying on DCF, including the <b>TSE Reporting Tool</b> and <b>Catalogue Browser</b>, will also be unavailable during this period.<br><br>Normal service is expected to resume on <b>4 January</b>.<br><br>We apologise for any inconvenience this may cause and thank you for your understanding and cooperation.<br><br>Kind regards
+    ]]>
+</entry>
+	<entry key="event.start">2026-12-17T12:00</entry>
+	<entry key="event.end">2027-01-04T08:00</entry>
+</properties>

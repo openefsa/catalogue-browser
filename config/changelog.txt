@@ -1,14 +1,7 @@
 
 -------------- What's new in this version:
-+ BR10 is no triggered if adding F01 or F02
-+ fixed bug on which terms were not always searchable in current hierarchy
-+ fixed bug that caused the crash while cloning/updating the ICT database (after a catalog update)
-+ fix bug with term name field allowing multiple lines in term property
-+ updated all project's libraries with Maven
-+ fixed bug that caused the user to be recognized as catalogue manager if logged in with openapi
-+ new "force remove" function for cat. managers (allows to remove a catalogue from db even if in reserve mode)
-+ optimised the printing of the term label (dismissed/non reportable)
-+ fixed bug "can edit" for catalogue managers
++ We have introduced a new Event Alert feature to keep users informed about temporary or scheduled service closures.
++ Users will receive notifications whenever one or more services become unavailable due to planned maintenance, unexpected interruptions, holidays, or other operational events.
 
 -------------- Changes in the previous versions:
 + Check the official <a href="Latest-Changes">wiki page</a> for further information
